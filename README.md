@@ -67,5 +67,8 @@ Output:
 <img width="1366" height="768" alt="Screenshot (480)" src="https://github.com/user-attachments/assets/6bc6e532-4b4b-4f65-a975-2f733444d96c" />
 
 
+Designing a Database for "CityCare Hospital" 
+
+<img width="1366" height="768" alt="Screenshot (500)" src="https://github.com/user-attachments/assets/3ab06fc2-63dc-4324-862b-8432d8a72633" />
 
 
